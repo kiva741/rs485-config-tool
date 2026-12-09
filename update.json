@@ -1,8 +1,8 @@
 {
-  "version": "1.2.10",
-  "notes": "1. 修复：已连接但「自动重连失败」横幅一直不消失（连接成功后自动清掉）\n2. 新增：型号搜索框加占位提示「搜索型号名称或编码...」（中英双语）\n3. 新增自检 --banner-selftest：验证横幅在连接成功后一定消失、占位提示随输入显隐\n4. 其余与 1.2.9 相同（在线翻译、批量补英文名、异常监听等）",
+  "version": "1.2.11",
+  "notes": "1. 深色主题下右键菜单看不清 → 补 ContextMenu 样式（深底浅字）\n2. 中英切换不彻底 → 负数口径子项、右键菜单项切语言时同步刷新\n3. 分类批量管理新增「删除选中的 N 个」（内置=隐藏可恢复，自定义=真删）",
   "page_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases",
-  "download_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases/download/1.2.10/rs485-1.2.10.zip",
-  "download_url_alt": "https://github.com/kiva741/rs485-config-tool/releases/download/1.2.10/rs485-1.2.10.zip",
-  "size_bytes": 63908220
+  "download_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases/download/1.2.11/rs485-1.2.11.zip",
+  "download_url_alt": "https://github.com/kiva741/rs485-config-tool/releases/download/1.2.11/rs485-1.2.11.zip",
+  "size_bytes": 63909955
 }
