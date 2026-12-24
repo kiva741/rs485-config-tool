@@ -1,8 +1,8 @@
 {
-  "version": "1.2.11",
-  "notes": "1. 深色主题下右键菜单看不清 → 补 ContextMenu 样式（深底浅字）\n2. 中英切换不彻底 → 负数口径子项、右键菜单项切语言时同步刷新\n3. 分类批量管理新增「删除选中的 N 个」（内置=隐藏可恢复，自定义=真删）",
+  "version": "1.2.12",
+  "notes": "1. 改设备地址后不用再断开重连：点「设置」写完新地址，软件自动切到新地址继续读取（以前必须断开再连接，否则连不上）\n2. 修复自动重连时串口被占用（Access to the path 'COM3' is denied）：重连前先释放旧串口再重新打开\n3. 运行日志底部新增「显示类型」下拉：默认「文字说明」，可切到「十六进制报文」直接看 01 03 00 00 00 02 C4 0B 这类原始帧\n4. 修复运行日志条数不刷新、导出按钮一直是灰的（「导出日志…」点不了）",
   "page_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases",
-  "download_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases/download/1.2.11/rs485-1.2.11.zip",
-  "download_url_alt": "https://github.com/kiva741/rs485-config-tool/releases/download/1.2.11/rs485-1.2.11.zip",
-  "size_bytes": 63909955
+  "download_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases/download/1.2.12/rs485-1.2.12.zip",
+  "download_url_alt": "https://github.com/kiva741/rs485-config-tool/releases/download/1.2.12/rs485-1.2.12.zip",
+  "size_bytes": 63913697
 }
