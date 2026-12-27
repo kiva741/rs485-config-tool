@@ -1,8 +1,8 @@
 {
-  "version": "1.2.12",
-  "notes": "1. 改设备地址后不用再断开重连：点「设置」写完新地址，软件自动切到新地址继续读取（以前必须断开再连接，否则连不上）\n2. 修复自动重连时串口被占用（Access to the path 'COM3' is denied）：重连前先释放旧串口再重新打开\n3. 运行日志底部新增「显示类型」下拉：默认「文字说明」，可切到「十六进制报文」直接看 01 03 00 00 00 02 C4 0B 这类原始帧\n4. 修复运行日志条数不刷新、导出按钮一直是灰的（「导出日志…」点不了）",
+  "version": "1.2.13",
+  "notes": "1. 新日志进来会自动滚到最下面，不用再手动往下滑（「十六进制报文」页签同样）\n2. 往上翻看旧记录时不会被拉回底部；滑回底部后继续自动跟随",
   "page_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases",
-  "download_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases/download/1.2.12/rs485-1.2.12.zip",
-  "download_url_alt": "https://github.com/kiva741/rs485-config-tool/releases/download/1.2.12/rs485-1.2.12.zip",
-  "size_bytes": 63913697
+  "download_url": "https://gitee.com/yuyu_git/rs485-config-tool/releases/download/1.2.13/rs485-1.2.13.zip",
+  "download_url_alt": "https://github.com/kiva741/rs485-config-tool/releases/download/1.2.13/rs485-1.2.13.zip",
+  "size_bytes": 63919425
 }
